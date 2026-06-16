@@ -1,5 +1,7 @@
 import { Check, Sparkles, Brain } from "lucide-react";
 
+import ogDesbloqueio from "@/assets/og-desbloqueio.jpg";
+
 import {
   FinalCTASection,
   HeroShell,
