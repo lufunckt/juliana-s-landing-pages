@@ -1,5 +1,7 @@
 import { Mic, Volume2, Sparkles } from "lucide-react";
 
+import ogVisibilidade from "@/assets/og-visibilidade.jpg";
+
 import {
   Eyebrow,
   FinalCTASection,

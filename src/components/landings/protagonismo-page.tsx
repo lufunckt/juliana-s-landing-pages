@@ -1,5 +1,7 @@
 import { Check, TrendingUp, UserCheck, ShieldCheck } from "lucide-react";
 
+import ogProtagonismo from "@/assets/og-protagonismo.jpg";
+
 import {
   FinalCTASection,
   HeroShell,
